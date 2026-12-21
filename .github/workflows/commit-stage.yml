@@ -1,6 +1,10 @@
 name: Commit Stage
 on: push
 
+permissions:
+  contents: read
+  packages: write
+
 env:
   REGISTRY: ghcr.io
   IMAGE_NAME: reliabletec/order-service
